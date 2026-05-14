@@ -1,0 +1,102 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>FAQ Accordion</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="FAQAccordionStyle.css" />
+</head>
+
+<body>
+
+<main class="faq-card" role="main" aria-label="FAQ Accordion">
+
+  <header class="faq-header">
+    <img src="icon-star.svg" alt="" aria-hidden="true" />
+    <h1>FAQs</h1>
+  </header>
+
+  <ul class="faq-list">
+
+    <li class="faq-item">
+      <h2>
+        <button
+          id="q1"
+          class="faq-question"
+          aria-expanded="true"
+          aria-controls="a1"
+        >
+          What is Frontend Mentor, and how will it help me?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+      </h2>
+
+      <div id="a1" class="faq-answer" role="region" aria-labelledby="q1">
+        <p>
+          Frontend Mentor offers realistic coding challenges to help developers improve their frontend coding skills
+          with projects in HTML, CSS, and JavaScript.
+        </p>
+      </div>
+    </li>
+
+    <li class="faq-item">
+      <h2>
+        <button id="q2" class="faq-question" aria-expanded="false" aria-controls="a2">
+          Is Frontend Mentor free?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+      </h2>
+
+      <div id="a2" class="faq-answer hidden" role="region" aria-labelledby="q2">
+        <p>
+          Yes, Frontend Mentor offers both free and premium coding challenges.
+        </p>
+      </div>
+    </li>
+
+    <li class="faq-item">
+      <h2>
+        <button id="q3" class="faq-question" aria-expanded="false" aria-controls="a3">
+          Can I use Frontend Mentor projects in my portfolio?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+      </h2>
+
+      <div id="a3" class="faq-answer hidden" role="region" aria-labelledby="q3">
+        <p>
+          Yes, you can use completed projects in your portfolio to showcase your skills.
+        </p>
+      </div>
+    </li>
+
+    <li class="faq-item">
+      <h2>
+        <button id="q4" class="faq-question" aria-expanded="false" aria-controls="a4">
+          How can I get help if I’m stuck on a challenge?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+      </h2>
+
+      <div id="a4" class="faq-answer hidden" role="region" aria-labelledby="q4">
+        <p>
+          You can ask questions in the Frontend Mentor community or access additional learning resources online.
+        </p>
+      </div>
+    </li>
+
+  </ul>
+
+</main>
+
+  <script src="FAQAccordionScript.js"></script>
+
+</body>
+</html>
